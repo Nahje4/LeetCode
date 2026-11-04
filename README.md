@@ -35,9 +35,9 @@
 
 <!-- STATS:START -->
 <img src="https://img.shields.io/badge/Easy-11%20%2F%20975-00B8A3?style=for-the-badge&labelColor=1A1A1A"/>
-<img src="https://img.shields.io/badge/Medium-3%20%2F%202138-FFC01E?style=for-the-badge&labelColor=1A1A1A"/>
+<img src="https://img.shields.io/badge/Medium-3%20%2F%202139-FFC01E?style=for-the-badge&labelColor=1A1A1A"/>
 <img src="https://img.shields.io/badge/Hard-2%20%2F%20987-EF4743?style=for-the-badge&labelColor=1A1A1A"/>
-<img src="https://img.shields.io/badge/Total-16%20%2F%204100-FFA116?style=for-the-badge&labelColor=1A1A1A"/>
+<img src="https://img.shields.io/badge/Total-16%20%2F%204101-FFA116?style=for-the-badge&labelColor=1A1A1A"/>
 <!-- STATS:END -->
 
 </div>
